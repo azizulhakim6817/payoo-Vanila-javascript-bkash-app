@@ -1,0 +1,28 @@
+1. button:------------------------------------------------
+   ---> e.previentDetault()
+   ---> type="submit"
+
+2. browser--> login succefull redireceted page -> ./home.html----------------
+   --- window.location.href = "./home.html";
+   *** browser alert :
+   ---> alert("Invailed credentials!");
+
+3. input type(text) convert = parseInt()
+
+4. rotate-180
+
+5. Browser ful heitgh screen ---> 100vh / h-screen
+
+6. flex flex-col justify-center items-center --> horizontal and virtical --> center 
+
+7. innerText add to title show ( $ 309239 ) 
+   const availableBalance = parseInt(document.getElementById("available").innerText);
+
+6. retun ----> back and hold function ---> not runing code --- error 
+
+7. display ---> none --------------------------
+   display --> block(show)
+   display ---> hidden
+
+8. document.getElementById("cashout-parent").style.display = "none";
+9.

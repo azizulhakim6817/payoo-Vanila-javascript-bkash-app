@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- daisyUI cdn link -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <!-- Tailwindcss cdn link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Font Awesome link -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- banilla CSS file -->
+    <link rel="stylesheet" href="./css/style.css" />
+
+    <title>Payoo MFS Resource App</title>
+  </head>
+  <body class="bg-[#f4f5f7] h-[100vh] flex justify-center items-center">
+    <main>
+      <section>
+        <div class="flex justify-center items-center">
+          <div class="h-[130px] w-[300px] bg-[url('./assets/bg.png')] bg-cover">
+            <img class="mx-auto mt-8" src="./assets/Group.png" alt="img" />
+          </div>
+        </div>
+        <div>
+          <form class="w-[350xp] p-5 bg-white rounded-2xl">
+            <!-- mobile -->
+            <div>
+              <label for="mobile-number">Mobile Number</label>
+              <input
+                type="text"
+                placeholder="Enter your number..."
+                id="mobile-number"
+                class="input bg-[#F4F5F7] broder rounded-3xl"
+              />
+            </div>
+            <!-- Enter 4 Digit Pin -->
+            <div class="mt-3">
+              <label for="pinInput">4 Digit Pin</label>
+
+              <input
+                id="pin-number"
+                type="text"
+                placeholder="Enter 4 Digit Pin..."
+                class="input bg-[#F4F5F7] rounded-3xl"
+              />
+            </div>
+            <!-- button -->
+            <div class="mt-4">
+              <button
+                id="loginButton"
+                class="btn btn-primary w-full bg-[#0874f2] rounded-3xl"
+              >
+                Login
+              </button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer></footer>
+    <script src="./js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,9 @@
+1. btn-3 -Transfer money-- box is boken-------------->
+          <div
+            class="flex flex-col justify-center items-center text-[14px] border-2 border-[#0808081a] rounded-[12px] bg-white"
+          >
+            <img class="mx-auto mt-4" src="./assets/money1.png" alt="" />
+            <h2 class="mt-2 mb-5 text-center text-[#080808b3]">Transfer</h2>
+          </div>
+
+2. 
